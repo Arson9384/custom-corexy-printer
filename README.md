@@ -13,7 +13,7 @@ I wanted to learn how 3D printers work, while maintaining the efficiency of an i
 
 - **Print area:** 220 × 220 × 250 mm
 - **Frame:** 380 × 400 × 480 mm (`2020` V-slot extrusion + 3 mm acrylic bracing panels)
-- **Motion:** CoreXY with six 300 mm `MGN12` rails + `MGN12H` blocks, 6 mm Gates GT2 belts, `695ZZ` idler rollers, and rear belt tension screws
+- **Motion:** CoreXY with six 300 mm `MGN12` rails + `MGN12H` blocks, 6 mm GT2 belts, `695ZZ` idler rollers, and rear belt tension screws
 - **Z-Axis:** 3 independent `T8×8` leadscrews + NEMA17 motors
 - **Bed:** 235 × 235 × 3 mm `MK3` 24 V aluminum heated plate (~220 W) on silicone columns above a 3 mm carrier plate
 - **Toolhead:** Direct-drive `BMG` dual-gear extruder (`17HS4023` pancake), `V6` all-metal 24 V 40 W hotend, dual `4010` blowers, `3D Touch` probe
@@ -21,7 +21,7 @@ I wanted to learn how 3D printers work, while maintaining the efficiency of an i
 
 ## Files
 
-- [BOM.csv](BOM.csv) — Bill of Materials sourced in Egypt (`26,434 EGP` / `$487.73` grant request; `30,961.94 EGP` / `$571.29` total including `already own` parts)
+- [BOM.csv](BOM.csv) — Bill of Materials sourced in Egypt (`26,568.57 EGP` / `$490.19` grant request including shipping; `31,096.51 EGP` / `$573.75` total including `already own` parts)
 - [Onshape CAD](https://cad.onshape.com/documents/52f575b631b93015033eb0eb/w/2a40aaefa962604f95d34fc1/e/f303e8c96cba89910268d1e5) — Public Onshape document
 - `CAD/printer_assembly_v3.step` — Full 3D CAD assembly
 - `CAD_source/` — CAD source scripts
