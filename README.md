@@ -31,3 +31,7 @@ I wanted to learn how 3D printers work, while maintaining the efficiency of an i
 ## Wiring Diagram
 
 ![Wiring Diagram](WIRING_DIAGRAM.png)
+
+## AI Disclosure
+
+I designed the printer concept, built the initial Onshape model, chose the specs and dimensions, sourced all parts from local Egyptian stores, and wrote the journal entries myself. AI was used as an assistant to place and align every object into its right position in the CAD assembly, adapt the open-source Marlin config to match my design, and format the wiring diagram based on my hardware setup.
