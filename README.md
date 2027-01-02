@@ -24,9 +24,8 @@ I wanted to learn how 3D printers work, while maintaining the efficiency of an i
 - [BOM.csv](BOM.csv) — Bill of Materials sourced in Egypt (`26,568.57 EGP` / `$490.19` grant request including shipping; `31,096.51 EGP` / `$573.75` total including `already own` parts)
 - [Onshape CAD](https://cad.onshape.com/documents/52f575b631b93015033eb0eb/w/2a40aaefa962604f95d34fc1/e/f303e8c96cba89910268d1e5) — Public Onshape document
 - `CAD/printer_assembly_v3.step` — Full 3D CAD assembly
-- `CAD_source/` — CAD source scripts
 - `STL_print/` — 17 parts to 3D print in ABS
-- `Firmware/` — Marlin 2.1.2.10 `Configuration.h`, `Configuration_adv.h`, and `FIRMWARE_CHANGES.md`
+- `Firmware/` — Marlin 2.1.2.10 `Configuration.h` and `Configuration_adv.h`
 
 ## Wiring Diagram
 
